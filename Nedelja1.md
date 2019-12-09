@@ -1,0 +1,1 @@
+Oho evo i decembra a evo i nas. Svim snagama krecemo projekat. Ove "nedelje" sam nacrtao u GIMP-u robota koji predstavlja glavnog lika i osposobio mu rudimentalne sposobnosti za kretanje u ravni. Sledece nedelje planiram da napravim platforme po kojima se robot krece i obradim kolizije, ako mi jos nesto padne na pamet odradicu i to. Necu da kacim sliku ove nedelje. Toliko. 
