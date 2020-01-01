@@ -18,4 +18,4 @@ Sledece nedelje planiram da:
 
 ![to a burning ring of fire](https://github.com/MATF-RS20/RS018-construct-crusade/blob/master/Screenshots/week_4_state_gif.gif)
 
-- update o stanju mog tima - komentar od prosle nedelje je bio malo optimisticn sa moje strane ipak je nova godina i praznici ali za para dana se nalazimo i kujemo plan. Beka zavrsava jedan sfml tutorijal i gleda dosadasnji kod da bi mogla da se sto elegantnije ubaci u pricu. Lea je na Bledu ali sam siguran da i ona razmislja o projektu. 
+- update o stanju mog tima - komentar od prosle nedelje je bio malo optimisticn sa moje strane ipak je nova godina i praznici ali za par dana se nalazimo i kujemo plan. Beka zavrsava jedan sfml tutorijal i gleda dosadasnji kod da bi mogla da se sto elegantnije ubaci u pricu. Lea je na Bledu ali sam siguran da i ona razmislja o projektu. 
