@@ -1,5 +1,5 @@
 
-Ove nedelje sam:
+**Ove nedelje sam:**
 
 Aca:
 - ubacio muziku
@@ -28,7 +28,7 @@ Lea:
 - napravila sam platforme za nivo 2 
 - animirala sam raptora - udarac repom
 
-Plan za sledecu nedelju:
+**Plan za sledecu nedelju:**
 
 Aca:
 - ubacivanje jos neprijatelja
