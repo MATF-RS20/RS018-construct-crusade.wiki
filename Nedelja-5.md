@@ -41,3 +41,8 @@ Beka:
 Lea:
 - zavrsavanje platformi
 - zavrsetak animacije raptora
+
+**Trenutni izgled igrice:**
+
+
+![I went down down down](https://github.com/MATF-RS20/RS018-construct-crusade/blob/master/Screenshots/week_5_state.gif)
